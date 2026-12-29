@@ -190,18 +190,18 @@
     ];
 
     const CERTIFICATES = [
-        { id: "adcp", title: "C, C++ & Python Programming (ADCP)", issuer: "Cadd Cae Computers", date: "Dec 2022 – May 2023", meta: "Grade A++", category: "certification", file: "./assets/certificates/c-cpp-python.jpg" },
-        { id: "java", title: "Programming with Java & Advance Java", issuer: "Gates Computer Education", date: "May – Aug 2025", meta: "Grade A", category: "certification", file: "./assets/certificates/java-j2ee.jpg" },
-        { id: "typewriting", title: "Junior Grade Typewriting English", issuer: "Govt. of Tamil Nadu", date: "Aug 2025", meta: "30 WPM · Distinction", category: "certification", file: "./assets/certificates/typewriting.jpg" },
-        { id: "nptel", title: "NPTEL Ethical Hacking", issuer: "IIT Kharagpur", date: "Jul – Oct 2026", meta: "12-Week Certification", category: "certification", file: "./assets/certificates/nptel-ethical-hacking.jpg" },
-        { id: "comm", title: "Corporate Communication Mastery", issuer: "Evoreia Skills & MKCE", date: "2026", meta: "Completion", category: "certification", file: "./assets/certificates/corporate-communication.jpg" },
-        { id: "internship", title: "Data Analytics Internship", issuer: "Cybernaut EdTech", date: "10 – 24 Jun 2026", meta: "Excel & Power BI", category: "internship", file: "./assets/certificates/internship-cybernaut.jpg" },
-        { id: "hackathon", title: "CIH'26 Innovation Hackathon", issuer: "Rathinam Global Univ.", date: "4 – 5 Aug 2026", meta: "24-Hr National Event", category: "event", file: "./assets/certificates/hackathon-cih26.jpg" },
-        { id: "expo", title: "Project Exhibition '26", issuer: "MKCE, Karur", date: "28 Feb 2026", meta: "Nutrition Tracking System", category: "event", file: "./assets/certificates/project-expo.jpg" },
-        { id: "seedling", title: "Seedling 2026 Business Plan", issuer: "MKCE · MBA & IIC", date: "16 Jul 2026", meta: "Competition", category: "event", file: "./assets/certificates/seedling-2026.jpg" },
-        { id: "selvam", title: "SELVAM SPARKZ - 25 Workshop", issuer: "Selvam College", date: "7 Nov 2025", meta: "Symposium Workshop", category: "event", file: "./assets/certificates/selvam-college.jpg" },
-        { id: "sri-eshwar", title: "THIRAN 2026 — How To Brand Yourself", issuer: "Sri Eshwar College", date: "4 – 6 Feb 2026", meta: "Fest Workshop", category: "event", file: "./assets/certificates/sri-eshwar-college.jpg" },
-        { id: "yuvasakthi", title: "YUVASAKTHI 2K26", issuer: "NPR College of Engg.", date: "6 Mar 2026", meta: "Battle of the Bidders", category: "event", file: "./assets/certificates/yuvashakthi.jpg" }
+        { id: "adcp", title: "C, C++ & Python Programming (ADCP)", issuer: "Cadd Cae Computers", date: "Dec 2022 – May 2023", meta: "Grade A++", category: "certification", file: "./c-cpp-python.jpg" },
+        { id: "java", title: "Programming with Java & Advance Java", issuer: "Gates Computer Education", date: "May – Aug 2025", meta: "Grade A", category: "certification", file: "./java-j2ee.jpg" },
+        { id: "typewriting", title: "Junior Grade Typewriting English", issuer: "Govt. of Tamil Nadu", date: "Aug 2025", meta: "30 WPM · Distinction", category: "certification", file: "./typewriting.jpg" },
+        { id: "nptel", title: "NPTEL Ethical Hacking", issuer: "IIT Kharagpur", date: "Jul – Oct 2026", meta: "12-Week Certification", category: "certification", file: "./nptel-ethical-hacking.jpg" },
+        { id: "comm", title: "Corporate Communication Mastery", issuer: "Evoreia Skills & MKCE", date: "2026", meta: "Completion", category: "certification", file: "./corporate-communication.jpg" },
+        { id: "internship", title: "Data Analytics Internship", issuer: "Cybernaut EdTech", date: "10 – 24 Jun 2026", meta: "Excel & Power BI", category: "internship", file: "./internship-cybernaut.jpg" },
+        { id: "hackathon", title: "CIH'26 Innovation Hackathon", issuer: "Rathinam Global Univ.", date: "4 – 5 Aug 2026", meta: "24-Hr National Event", category: "event", file: "./hackathon-cih26.jpg" },
+        { id: "expo", title: "Project Exhibition '26", issuer: "MKCE, Karur", date: "28 Feb 2026", meta: "Nutrition Tracking System", category: "event", file: "./project-expo.jpg" },
+        { id: "seedling", title: "Seedling 2026 Business Plan", issuer: "MKCE · MBA & IIC", date: "16 Jul 2026", meta: "Competition", category: "event", file: "./seedling-2026.jpg" },
+        { id: "selvam", title: "SELVAM SPARKZ - 25 Workshop", issuer: "Selvam College", date: "7 Nov 2025", meta: "Symposium Workshop", category: "event", file: "./selvam-college.jpg" },
+        { id: "sri-eshwar", title: "THIRAN 2026 — How To Brand Yourself", issuer: "Sri Eshwar College", date: "4 – 6 Feb 2026", meta: "Fest Workshop", category: "event", file: "./sri-eshwar-college.jpg" },
+        { id: "yuvasakthi", title: "YUVASAKTHI 2K26", issuer: "NPR College of Engg.", date: "6 Mar 2026", meta: "Battle of the Bidders", category: "event", file: "./yuvashakthi.jpg" }
     ];
 
     // =========================================================
