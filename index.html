@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#05080f">
+    <meta name="description" content="Anbarasu R G — B.Tech CSBS Student (CGPA 8.52), Aspiring Data Analyst, Python & Power BI Developer. Projects, verified credentials, and executive resume.">
+    <title>Anbarasu R G — Data Analytics &amp; Engineering Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-view="overview">
+    <!-- Ambient Architectural Grid + Mesh Glow + Subtle Constellation Canvas -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-mesh bg-mesh-teal" aria-hidden="true"></div>
+    <div class="bg-mesh bg-mesh-indigo" aria-hidden="true"></div>
+    <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-track" aria-hidden="true">
+        <div class="scroll-fill" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Subtle Custom Cursor (Desktop Only) -->
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+        <span class="cursor-text" id="cursorText"></span>
+    </div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+    <!-- Floating Glass Navigation -->
+    <header class="navbar" id="navbar">
+        <a href="#home" class="brand" aria-label="Anbarasu R G home">
+            <span class="brand-mark">R G<span>.</span></span>
+            <span class="brand-name">ANBARASU</span>
+        </a>
+
+        <nav class="nav-pill" id="navPill" aria-label="Primary navigation">
+            <a href="#home" class="nav-link active" data-section="home">Home</a>
+            <a href="#about" class="nav-link" data-section="about">Overview</a>
+            <a href="#projects" class="nav-link" data-section="projects">Work</a>
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+            <a href="#journey" class="nav-link" data-section="journey">Milestones</a>
+            <a href="#credentials" class="nav-link" data-section="credentials">Credentials</a>
+            <a href="#resume" class="nav-link" data-section="resume">Resume</a>
+        </nav>
+
+        <div class="nav-right">
+            <button type="button" class="cmd-btn" id="cmdTrigger" aria-label="Quick jump (Ctrl+K)" title="Quick Jump (Ctrl+K)">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+                <span>Ctrl K</span>
+            </button>
+
+            <div class="lens-wrap">
+                <button type="button" class="lens-btn" id="lensBtn" aria-haspopup="true" aria-expanded="false" aria-controls="lensMenu">
+                    <span class="lens-dot" aria-hidden="true"></span>
+                    <span id="lensLabel">Overview</span>
+                    <span class="lens-caret" aria-hidden="true">▾</span>
+                </button>
+
+                <div class="lens-menu" id="lensMenu" role="menu" aria-hidden="true">
+                    <div class="lens-menu-head">
+                        <span class="mono">VIEW MODE</span>
+                        <small>Prioritize sections for your role</small>
+                    </div>
+                    <button type="button" class="lens-option active" data-view="overview" role="menuitem">
+                        <span class="lens-badge teal">OV</span>
+                        <div>
+                            <strong>Overview</strong>
+                            <small>Balanced story &amp; impact</small>
+                        </div>
+                    </button>
+                    <button type="button" class="lens-option" data-view="recruiter" role="menuitem">
+                        <span class="lens-badge amber">RC</span>
+                        <div>
+                            <strong>Recruiter</strong>
+                            <small>Resume, CGPA 8.52 &amp; certs first</small>
+                        </div>
+                    </button>
+                    <button type="button" class="lens-option" data-view="analyst" role="menuitem">
+                        <span class="lens-badge indigo">DA</span>
+                        <div>
+                            <strong>Data Lead</strong>
+                            <small>Projects, Power BI &amp; stack first</small>
+                        </div>
+                    </button>
+                    <button type="button" class="lens-option" data-view="builder" role="menuitem">
+                        <span class="lens-badge green">BL</span>
+                        <div>
+                            <strong>Builder</strong>
+                            <small>Milestones &amp; tech work first</small>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <a href="#contact" class="nav-cta">Let's Talk</a>
+
+            <button type="button" class="mobile-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileDrawer">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <nav aria-label="Mobile navigation">
+            <a href="#home">Home</a>
+            <a href="#about">Overview</a>
+            <a href="#projects">Work</a>
+            <a href="#skills">Skills</a>
+            <a href="#journey">Milestones</a>
+            <a href="#credentials">Credentials</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Let's Talk</a>
+        </nav>
+    </div>
+
+    <!-- HERO: ASYMMETRIC BENTO SPOTLIGHT -->
+    <section id="home" class="hero">
+        <div class="container hero-layout">
+            <div class="hero-copy">
+                <div class="availability-pill">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    <span>Open to Data Analyst Internships &amp; Collaborations</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Turning raw data<br>into <em>decisions</em><br>that matter.
+                </h1>
+
+                <p class="hero-subtitle">
+                    I'm <strong>Anbarasu R G</strong> — a B.Tech CSBS student at MKCE
+                    (<strong>CGPA 8.52</strong>) focused on <span class="role-rotator" id="roleRotator">Data Analytics</span>,
+                    Power BI dashboards, Python, and practical AI applications.
+                </p>
+
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore Selected Work <span aria-hidden="true">↗</span>
+                    </a>
+                    <button type="button" class="btn btn-ghost" id="heroOpenResume">
+                        View Resume
+                    </button>
+                    <button type="button" class="btn btn-icon" id="heroCopyEmail" aria-label="Copy email address" title="Copy email">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    </button>
+                </div>
+
+                <div class="hero-meta">
+                    <span><strong class="mono accent">01</strong> Karur, India</span>
+                    <span><strong class="mono accent">02</strong> Python · Power BI · Excel</span>
+                    <span><strong class="mono accent">03</strong> 1st Prize Hackathon Winner</span>
+                </div>
+            </div>
+
+            <!-- Right Bento Portrait + Live Telemetry Snapshot -->
+            <div class="hero-bento">
+                <div class="portrait-card" id="portraitCard">
+                    <div class="portrait-circle-wrap">
+                        <div class="portrait-ring" aria-hidden="true"></div>
+                        <div class="portrait-circle">
+                            <img src="./assets/Anbu_IMG.jpg" alt="Portrait of Anbarasu R G">
+                        </div>
+                    </div>
+                    <div class="portrait-caption">
+                        <span class="mono teal">ANBARASU R G</span>
+                        <strong>Aspiring Data Analyst</strong>
+                        <small>B.Tech — CSBS · MKCE</small>
+                    </div>
+                </div>
+
+                <div class="telemetry-card">
+                    <div class="telemetry-head">
+                        <span class="mono">ANALYTICS SNAPSHOT</span>
+                        <span class="status-tag">● ACTIVE 2026</span>
+                    </div>
+
+                    <div class="kpi-row">
+                        <div class="kpi">
+                            <strong class="amber">8.52</strong>
+                            <span>Current CGPA</span>
+                        </div>
+                        <div class="kpi">
+                            <strong class="teal">05</strong>
+                            <span>Key Projects</span>
+                        </div>
+                        <div class="kpi">
+                            <strong class="indigo">12</strong>
+                            <span>Credentials</span>
+                        </div>
+                        <div class="kpi">
+                            <strong class="green">1st</strong>
+                            <span>Hackathon</span>
+                        </div>
+                    </div>
+
+                    <!-- Smooth Analytics Sparkline -->
+                    <div class="sparkline-wrap" aria-hidden="true">
+                        <div class="sparkline-labels">
+                            <span class="mono">LEARNING TRAJECTORY</span>
+                            <span class="mono teal">2022 → 2026</span>
+                        </div>
+                        <svg viewBox="0 0 320 68" class="sparkline" fill="none">
+                            <defs>
+                                <linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#14f1d9" stop-opacity="0.35"/>
+                                    <stop offset="100%" stop-color="#14f1d9" stop-opacity="0"/>
+                                </linearGradient>
+                            </defs>
+                            <path d="M0 58 C40 54, 60 44, 96 42 C132 40, 152 28, 190 26 C228 24, 255 12, 320 6 L320 68 L0 68 Z" fill="url(#sparkGrad)"/>
+                            <path d="M0 58 C40 54, 60 44, 96 42 C132 40, 152 28, 190 26 C228 24, 255 12, 320 6" stroke="#14f1d9" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="96" cy="42" r="3.5" fill="#6366f1"/>
+                            <circle cx="190" cy="26" r="3.5" fill="#fbbf24"/>
+                            <circle cx="320" cy="6" r="4" fill="#14f1d9"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DYNAMICALLY ORDERED MAIN SECTIONS -->
+    <main id="orderedSections" class="ordered-sections">
+
+        <!-- 01 OVERVIEW (BENTO GRID) -->
+        <section id="about" class="section reveal" data-section-id="about">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-index">01 / OVERVIEW</span>
+                    <h2 class="section-title">The person <em>behind</em> the data.</h2>
+                </div>
+
+                <div class="bento-grid">
+                    <article class="bento-card bento-span-2 bento-bio">
+                        <span class="mono teal">PROFILE · SUMMARY</span>
+                        <blockquote class="bento-quote">
+                            “Good analysis isn't just charts—it's clarity that helps teams act faster and build smarter.”
+                        </blockquote>
+                        <p>
+                            I'm a Computer Science and Business Systems student at
+                            <strong>M. Kumarasamy College of Engineering, Karur</strong>,
+                            combining engineering fundamentals with business thinking.
+                            I enjoy transforming messy datasets into structured insights
+                            and shipping useful Python, Power BI, and AI-enabled tools.
+                        </p>
+                        <div class="chip-list">
+                            <span>Data Analytics</span>
+                            <span>Power BI</span>
+                            <span>Python</span>
+                            <span>Excel Reporting</span>
+                            <span>AI Applications</span>
+                            <span>IoT Systems</span>
+                        </div>
+                    </article>
+
+                    <article class="bento-card bento-accent-amber">
+                        <span class="mono amber">ACADEMIC STANDING</span>
+                        <div class="big-metric">8.52<span>/10</span></div>
+                        <h3>B.Tech — CSBS</h3>
+                        <p>M. Kumarasamy College of Engineering, Karur</p>
+                    </article>
+
+                    <article class="bento-card bento-accent-teal">
+                        <span class="mono teal">CAREER DIRECTION</span>
+                        <h3>Data Analyst</h3>
+                        <p>Focused on KPI reporting, data cleaning, visual storytelling, and Python-backed analytics workflows.</p>
+                        <span class="mini-tag">Intern @ Cybernaut EdTech</span>
+                    </article>
+
+                    <article class="bento-card bento-accent-indigo">
+                        <span class="mono indigo">RECOGNITION</span>
+                        <div class="award-line">🏆 First Prize Winner</div>
+                        <h3>College Hackathon</h3>
+                        <p>Built <strong>HealthGuard</strong>, an IoT smart healthcare monitoring &amp; emergency alert system using Python, Flask, and ESP32.</p>
+                    </article>
+
+                    <article class="bento-card bento-focus">
+                        <span class="mono">CURRENT TOOLKIT</span>
+                        <div class="toolkit-pills">
+                            <span>Python</span>
+                            <span>Power BI</span>
+                            <span>Excel</span>
+                            <span>C / C++</span>
+                            <span>Java</span>
+                            <span>Flask</span>
+                            <span>HTML/CSS/JS</span>
+                            <span>ESP32</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 SELECTED WORK (FILTERABLE SHOWCASE GRID + MODAL) -->
+        <section id="projects" class="section reveal" data-section-id="projects">
+            <div class="container">
+                <div class="section-head-split">
+                    <div>
+                        <span class="section-index">02 / SELECTED WORK</span>
+                        <h2 class="section-title">Featured <em>projects</em>.</h2>
+                    </div>
+                    <div class="filter-bar" role="tablist" aria-label="Filter projects">
+                        <button type="button" class="filter-btn active" data-proj-filter="all">All (5)</button>
+                        <button type="button" class="filter-btn" data-proj-filter="data">Data &amp; BI (2)</button>
+                        <button type="button" class="filter-btn" data-proj-filter="ai">AI &amp; Web (2)</button>
+                        <button type="button" class="filter-btn" data-proj-filter="iot">IoT (1)</button>
+                    </div>
+                </div>
+
+                <div class="work-grid" id="workGrid"></div>
+            </div>
+        </section>
+
+        <!-- 03 SKILL MATRIX (SPOTLIGHT TILES) -->
+        <section id="skills" class="section reveal" data-section-id="skills">
+            <div class="container">
+                <div class="section-head-split">
+                    <div>
+                        <span class="section-index">03 / SKILL MATRIX</span>
+                        <h2 class="section-title">Tools &amp; <em>capabilities</em>.</h2>
+                    </div>
+                    <p class="section-note">Select a discipline to explore proficiency. Hover over tiles for the interactive spotlight.</p>
+                </div>
+
+                <div class="skills-layout">
+                    <div class="skills-tabs" id="skillTabs" role="tablist" aria-label="Skill disciplines"></div>
+                    <div class="skills-panel">
+                        <div class="skills-panel-head" id="skillPanelHead"></div>
+                        <div class="skills-grid" id="skillGrid" role="tabpanel"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 MILESTONES (INTERACTIVE CHAPTER TIMELINE) -->
+        <section id="journey" class="section reveal" data-section-id="journey">
+            <div class="container">
+                <div class="section-head-split">
+                    <div>
+                        <span class="section-index">04 / MILESTONES</span>
+                        <h2 class="section-title">Growth <em>timeline</em>.</h2>
+                    </div>
+                    <div class="chapter-tabs" role="tablist" aria-label="Milestone chapters">
+                        <button type="button" class="chapter-btn active" data-chapter="all">All</button>
+                        <button type="button" class="chapter-btn" data-chapter="analytics">Analytics</button>
+                        <button type="button" class="chapter-btn" data-chapter="foundations">Foundations</button>
+                        <button type="button" class="chapter-btn" data-chapter="events">Competitions</button>
+                    </div>
+                </div>
+
+                <div class="timeline" id="timeline"></div>
+            </div>
+        </section>
+
+        <!-- 05 VERIFIED CREDENTIALS (LAURELS + CERTIFICATE VAULT) -->
+        <section id="credentials" class="section reveal" data-section-id="credentials">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-index">05 / CREDENTIALS</span>
+                    <h2 class="section-title">Verified <em>achievements</em>.</h2>
+                </div>
+
+                <div class="honors-row">
+                    <article class="honor-card">
+                        <span class="mono amber">HONOR · 01</span>
+                        <h3>Hackathon First Prize</h3>
+                        <p>Secured 1st place for developing <strong>HealthGuard</strong>, an IoT smart healthcare monitoring and alert system.</p>
+                    </article>
+                    <article class="honor-card">
+                        <span class="mono amber">HONOR · 02</span>
+                        <h3>Typewriting Distinction</h3>
+                        <p>Tamil Nadu Govt. Technical Exam — <strong>English Junior (30 WPM)</strong>, First Class with Distinction.</p>
+                    </article>
+                    <article class="honor-card">
+                        <span class="mono amber">HONOR · 03</span>
+                        <h3>NPTEL · IIT Kharagpur</h3>
+                        <p>Completed the 12-week proctored <strong>Ethical Hacking</strong> certification examination (SWAYAM).</p>
+                    </article>
+                </div>
+
+                <div class="vault-bar">
+                    <div>
+                        <h3>Certificate Vault <span class="mono teal" id="vaultCount">12</span></h3>
+                        <p class="section-note">Click any credential to inspect the full verified certificate image.</p>
+                    </div>
+                    <div class="filter-bar" role="tablist" aria-label="Filter certificates">
+                        <button type="button" class="filter-btn active" data-cert-filter="all">All (12)</button>
+                        <button type="button" class="filter-btn" data-cert-filter="certification">Certifications (5)</button>
+                        <button type="button" class="filter-btn" data-cert-filter="internship">Internship (1)</button>
+                        <button type="button" class="filter-btn" data-cert-filter="event">Events (6)</button>
+                    </div>
+                </div>
+
+                <div class="vault-grid" id="vaultGrid"></div>
+            </div>
+        </section>
+
+        <!-- 06 EXECUTIVE RESUME -->
+        <section id="resume" class="section reveal" data-section-id="resume">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-index">06 / RESUME</span>
+                    <h2 class="section-title">Everything, on <em>one page</em>.</h2>
+                </div>
+
+                <div class="resume-layout">
+                    <article class="resume-card">
+                        <div class="resume-card-top">
+                            <div>
+                                <span class="mono teal">UPDATED 2026</span>
+                                <h3>ANBARASU R G</h3>
+                                <p>B.Tech CSBS · Aspiring Data Analyst · CGPA 8.52</p>
+                            </div>
+                            <span class="live-pill">● Ready for Roles</span>
+                        </div>
+
+                        <div class="resume-links">
+                            <a href="mailto:anbarasug7777@gmail.com">anbarasug7777@gmail.com</a>
+                            <a href="https://www.linkedin.com/in/anbarasu-r-g-172497379/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                            <a href="https://github.com/Anbu7777" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+
+                        <div class="resume-sec">
+                            <h4>OBJECTIVE</h4>
+                            <p>Aspiring Data Analyst pursuing B.Tech in Computer Science and Business Systems (CGPA: 8.52) with hands-on exposure to Python, Power BI, Microsoft Excel, and AI-enabled web applications. Seeking internships and analytical roles to turn data into business clarity.</p>
+                        </div>
+
+                        <div class="resume-sec">
+                            <h4>EDUCATION &amp; INTERNSHIP</h4>
+                            <div class="resume-line">
+                                <div>
+                                    <strong>M. Kumarasamy College of Engineering, Karur</strong>
+                                    <p>B.Tech — Computer Science and Business Systems</p>
+                                </div>
+                                <span class="mono amber">CGPA 8.52</span>
+                            </div>
+                            <div class="resume-line">
+                                <div>
+                                    <strong>Cybernaut EdTech Private Limited</strong>
+                                    <p>Data Analytics Intern — Excel, Power BI &amp; Reporting</p>
+                                </div>
+                                <span class="mono">JUN 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="resume-sec">
+                            <h4>KEY PROJECTS</h4>
+                            <ul>
+                                <li><strong>HealthGuard (🏆 1st Prize):</strong> IoT healthcare monitoring &amp; alerts — Python, Flask, ESP32.</li>
+                                <li><strong>Udyam Guide (Live):</strong> Bilingual Tamil/English AI government scheme finder on Vercel.</li>
+                                <li><strong>Power BI Dashboards &amp; Excel Sales Analysis:</strong> Interactive KPI &amp; trend reporting.</li>
+                                <li><strong>AcademeX:</strong> AI-powered student planning &amp; performance insight platform.</li>
+                            </ul>
+                        </div>
+
+                        <div class="resume-sec">
+                            <h4>CERTIFICATIONS</h4>
+                            <ul>
+                                <li>ADCP (C &amp; Graphics, C++, Python) — Cadd Cae Computers, <strong>Grade A++</strong></li>
+                                <li>Java &amp; Advance Java — Gates Computer Education, <strong>Grade A</strong></li>
+                                <li>Typewriting English Junior (30 WPM) — Govt. of TN, <strong>Distinction</strong></li>
+                                <li>NPTEL Ethical Hacking — IIT Kharagpur (12 Weeks)</li>
+                                <li>Corporate Communication Mastery — Evoreia Skills &amp; MKCE</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <aside class="resume-aside">
+                        <div class="aside-card">
+                            <span class="mono teal">EXPORT &amp; PRINT</span>
+                            <p class="aside-quote">Clean, ATS-ready,<br><em>one click away.</em></p>
+
+                            <button type="button" class="btn btn-primary btn-full" id="openResumeModal">
+                                Open Printable View
+                            </button>
+                            <button type="button" class="btn btn-ghost btn-full" id="downloadResumeBtn">
+                                ⤓ Download HTML Resume
+                            </button>
+
+                            <div class="aside-stats">
+                                <div><strong>8.52</strong><span>CGPA</span></div>
+                                <div><strong>5</strong><span>Projects</span></div>
+                                <div><strong>12</strong><span>Certs</span></div>
+                                <div><strong>1st</strong><span>Hackathon</span></div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 07 CONTACT -->
+    <section id="contact" class="contact-section reveal">
+        <div class="container contact-grid">
+            <div class="contact-copy">
+                <span class="section-index">07 / CONNECT</span>
+                <h2 class="contact-title">Let's build<br>something <em>meaningful</em>.</h2>
+                <p>
+                    Open to Data Analyst internships, analytics projects,
+                    hackathons, and technical collaborations. Let's connect.
+                </p>
+
+                <div class="contact-links">
+                    <button type="button" class="contact-pill" id="copyEmailBtn">
+                        <span>✉</span>
+                        <div>
+                            <small>EMAIL (CLICK TO COPY)</small>
+                            <strong>anbarasug7777@gmail.com</strong>
+                        </div>
+                    </button>
+                    <a href="https://www.linkedin.com/in/anbarasu-r-g-172497379/" target="_blank" rel="noopener noreferrer" class="contact-pill">
+                        <span>in</span>
+                        <div>
+                            <small>LINKEDIN</small>
+                            <strong>anbarasu-r-g-172497379 ↗</strong>
+                        </div>
+                    </a>
+                    <a href="https://github.com/Anbu7777" target="_blank" rel="noopener noreferrer" class="contact-pill">
+                        <span>&lt;/&gt;</span>
+                        <div>
+                            <small>GITHUB</small>
+                            <strong>github.com/Anbu7777 ↗</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+                <h3>Send a message</h3>
+                <div class="form-pair">
+                    <div>
+                        <label for="contactName">Name</label>
+                        <input type="text" id="contactName" placeholder="Your name" autocomplete="name" required>
+                    </div>
+                    <div>
+                        <label for="contactEmail">Email</label>
+                        <input type="email" id="contactEmail" placeholder="you@example.com" autocomplete="email" required>
+                    </div>
+                </div>
+                <div>
+                    <label for="contactMessage">Message</label>
+                    <textarea id="contactMessage" rows="5" placeholder="Tell me about the role, project, or idea..." required></textarea>
+                </div>
+                <div class="form-actions">
+                    <span id="formStatus" class="form-status" role="status" aria-live="polite"></span>
+                    <button type="submit" class="btn btn-primary">Send Message ↗</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="brand-mark">R G<span>.</span></span>
+            <p>© 2026 Anbarasu R G · Built for clarity, analytics &amp; impact</p>
+            <a href="#home" class="back-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <!-- PROJECT DETAIL MODAL -->
+    <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="projectModalTitle">
+        <div class="modal-sheet">
+            <button type="button" class="modal-close" id="closeProjectModal" aria-label="Close project details">✕</button>
+            <div class="project-modal-head" id="projectModalHead"></div>
+            <div class="project-modal-body" id="projectModalBody"></div>
+        </div>
+    </div>
+
+    <!-- CERTIFICATE LIGHTBOX MODAL -->
+    <div class="modal-backdrop" id="certificateModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="certModalTitle">
+        <div class="modal-sheet cert-sheet">
+            <div class="cert-head">
+                <div>
+                    <span class="mono teal" id="certModalIssuer">CREDENTIAL</span>
+                    <h3 id="certModalTitle">Certificate</h3>
+                </div>
+                <button type="button" class="modal-close static" id="closeCertModal" aria-label="Close certificate">✕</button>
+            </div>
+            <div class="cert-frame">
+                <img id="certificatePreview" src="" alt="Certificate preview">
+                <div class="cert-missing" id="certificateMissing" hidden>
+                    <p>Certificate image not found yet.</p>
+                    <small id="certificateMissingPath"></small>
+                </div>
+            </div>
+            <div class="cert-foot">
+                <span class="mono" id="certModalMeta"></span>
+                <button type="button" class="btn btn-ghost btn-sm" id="closeCertBottom">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRINTABLE RESUME MODAL -->
+    <div class="modal-backdrop resume-modal" id="resumeModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="resumeModalTitle">
+        <div class="resume-toolbar">
+            <span id="resumeModalTitle" class="mono">ANBARASU R G — RESUME</span>
+            <div class="toolbar-btns">
+                <button type="button" class="btn btn-primary btn-sm" id="printResumeBtn">Print / Save PDF</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="downloadResumeModalBtn">⤓ Download HTML</button>
+                <button type="button" class="modal-close static" id="closeResumeModal" aria-label="Close resume">✕</button>
+            </div>
+        </div>
+        <div class="resume-scroll">
+            <article class="resume-paper" id="resumePaper"></article>
+        </div>
+    </div>
+
+    <!-- COMMAND PALETTE (CTRL+K) -->
+    <div class="modal-backdrop cmd-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Quick navigation">
+        <div class="cmd-sheet">
+            <div class="cmd-input-row">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+                <input type="text" id="cmdInput" placeholder="Search sections, projects, certificates, or actions..." autocomplete="off">
+                <kbd>ESC</kbd>
+            </div>
+            <div class="cmd-list" id="cmdList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
